@@ -1,0 +1,10 @@
+pip install torch==2.1.2
+pip install numpy
+pip install gensim
+pip install pandas
+pip install nltk
+pip install datefinder
+pip install unidecode
+pip install tqdm
+pip install scikit-learn
+pip install gdown

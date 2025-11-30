@@ -1,0 +1,2 @@
+Changed End OF Line format for run_model.sh.
+In earlier submission EOL format worked on windows but gave error on Linux.
