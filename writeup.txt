@@ -1,0 +1,12 @@
+1. Created word to index vocabulary for the corpus, and saved it in the same directory.
+2. Loaded pre-trained glove embeddings to initialise the word vectors.
+
+
+Architecture - Bidirectional Attention Flow (BiDAF)
+https://arxiv.org/abs/1611.01603
+
+Separate models for row and column, for column classification across all columns , for row batches have been created with ecah batch
+containing positive label row , question , negative label row , question and the objective is to increase probability (output) for 
+positive label batch and decrease probability for negative label batch (using loss as in word2vec)
+
+All the models and data needed while testing is saved in the directory during training.
